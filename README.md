@@ -1,13 +1,12 @@
-👋 Hey, I’m Sudhanshu Shekhar — a passionate problem solver who turns coffee ☕ into clean, scalable code.
+Sudhanshu Shekhar — Software Engineer who turns coffee into distributed systems that (mostly) don't page you at 3 AM.
 
-💡 Full-Stack Engineer & GenAI Enthusiast:
-I build powerful backends, design user-first frontends, and dabble in AI to create systems that think before you do. 🚀
+Full-Stack Engineer & AI Systems Builder: I design backends that scale, frontends people actually enjoy using, and AI agents that occasionally think faster than I do. Currently leading engineering initiatives at Marsh McLennan and previously co-led the AI team and founded the voice automation team at Chat360 — turns out "just ship it" works better with a plan.
 
-🌍 From architecting APIs that scale the world to optimizing GenAI for e-commerce, I love pushing tech boundaries.
+From re-architecting monoliths into microservices to building end-to-end LLM decision engines and voice agents that actually pick up the phone, I like systems that are fast, reliable, and don't require a 2 AM Slack apology.
 
-🔧 Fav Stack: Python, Golang, JavaScript, Redis, Docker, Django, NodeJS.
+Stack of choice: Go, Python, TypeScript, FastAPI, Django, React/Next.js, Redis, PostgreSQL, Docker, Kubernetes, AWS/Azure.
 
-🏆 Achievements: LeetCode Knight, Codeforces Specialist, and always looking for the next challenge!
+Credentials that impress exactly no one at parties: LeetCode Knight (top 5.2%), Codeforces Specialist, and a resume that says "2+ years experience" but a git history that suggests otherwise.
 
 | ![Sudhanshu's github stats](https://github-readme-stats.vercel.app/api?username=shekhar8352&show_icons=true&theme=tokyonight) | ![Sudhanshu's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shekhar8352&theme=tokyonight)                                                                                                         |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
