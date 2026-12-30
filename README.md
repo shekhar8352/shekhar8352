@@ -13,3 +13,8 @@ These days I do that at Marsh. Before that, I started the voice AI team at Chat3
 **Off the clock:** LeetCode Knight, Codeforces Specialist, and turning cricket into [side projects](https://github.com/shekhar8352/cricket-card-game). Fuelled by coffee, motivated by not getting paged at 3 AM.
 
 [LinkedIn](https://www.linkedin.com/in/sudhanshu-shekhar-631683204/) · [Twitter](https://twitter.com/Sudhans96022502) · [Do not click](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+<p align="left">
+  <img height="170" src="https://streak-stats.demolab.com/?user=shekhar8352&theme=tokyonight" alt="Sudhanshu's GitHub streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shekhar8352&theme=tokyonight" alt="Sudhanshu's top languages by repository" />
+</p>
